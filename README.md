@@ -24,6 +24,10 @@ Una conversión no oficial de **Real Racing 3 v14.0.1** para jugar en la **PS Vi
 - 🏁 **Pistas pesadas que caben:** Le Mans (también de noche 🌙), Bathurst, Silverstone F1, Nürburgring.
 - 📶 Misiones sin conexión, 🏆 trucos (L+R+△), ✍️ tu nombre, y 💾 **tu partida de la 3.6.0 se conserva**.
 
+### 🔧 Arreglos
+- 👀 **Vista hacia atrás:** la cámara ya no se ve desde el techo; ahora muestra el coche entero y a los rivales detrás.
+- 🏠 **Garaje:** ya se ve bien (antes la pantalla podía quedarse en blanco).
+
 ### 💾 Instalación
 **1.** 📲 Instala **`RR3_14.0.1.vpk`** con VitaShell.
 **2.** 📁 Aporta los datos del juego en `ux0:data/RR3 14.0.1/`. Hay **dos formas** (elige una):
@@ -54,6 +58,10 @@ An unofficial conversion of **Real Racing 3 v14.0.1** to play on the **PS Vita**
 - 🌅 **iOS lens flare**, 🛑 **braking line** (Switch-style), ⏪ **rewind**, 🧠 **tougher rivals**.
 - 🏁 **Heavy tracks that fit:** Le Mans (night too 🌙), Bathurst, Silverstone F1, Nürburgring.
 - 📶 Offline missions, 🏆 cheats (L+R+△), ✍️ your name, and 💾 **your 3.6.0 save carries over**.
+
+### 🔧 Fixes
+- 👀 **Rear view:** the camera is no longer up on the roof; it now shows the whole car and the rivals behind you.
+- 🏠 **Garage:** now displays correctly (the screen could previously come up blank).
 
 ### 💾 Installation
 **1.** 📲 Install **`RR3_14.0.1.vpk`** with VitaShell.
